@@ -833,26 +833,8 @@
     width:17px;height:17px;border-radius:5px;background:#03C75A;color:#fff;
     font-size:10.5px;font-weight:800;font-style:normal;letter-spacing:0;
   }
-  .rev-toggle{
-    display:inline-flex;align-items:center;gap:7px;height:42px;padding:0 16px;border-radius:999px;
-    border:1px solid var(--line);background:#fff;color:var(--ink-2);
-    font-size:13px;font-weight:700;letter-spacing:-0.01em;cursor:pointer;white-space:nowrap;
-    box-shadow:0 12px 24px -20px rgba(25,115,190,.5);
-    transition:border-color .2s ease,color .2s ease,background .2s ease;
-  }
-  .rev-toggle:hover{border-color:var(--blue-300);color:var(--blue-700)}
-  .rev-toggle:active{transform:scale(.98)}
-  .rev-toggle svg{width:15px;height:15px;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-  .rev-toggle .ic-play{display:none;fill:currentColor;stroke:none}
-  .rev-toggle .lb-play{display:none}
-  .rev-toggle[aria-pressed="true"]{border-color:var(--blue-300);background:var(--mist);color:var(--blue-700)}
-  .rev-toggle[aria-pressed="true"] .ic-pause{display:none}
-  .rev-toggle[aria-pressed="true"] .ic-play{display:block}
-  .rev-toggle[aria-pressed="true"] .lb-run{display:none}
-  .rev-toggle[aria-pressed="true"] .lb-play{display:inline}
-
   .rev-mq{
-    --rcw:300px;--rgap:18px;--rdur:76s;
+    --rcw:300px;--rgap:18px;--rdur:90s;
     position:relative;overflow:hidden;padding:10px 0 26px;
     -webkit-mask-image:linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%);
     mask-image:linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%);
@@ -860,8 +842,6 @@
   .rev-track{display:flex;width:max-content;animation:revScroll var(--rdur) linear infinite;will-change:transform}
   @keyframes revScroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
   .rev-set{display:flex;align-items:stretch;gap:var(--rgap);padding-right:var(--rgap)}
-  .rev-mq.is-paused .rev-track{animation-play-state:paused}
-  @media(hover:hover) and (pointer:fine){ .rev-mq:hover .rev-track{animation-play-state:paused} }
 
   .rcard{
     flex:0 0 auto;width:var(--rcw);min-width:0;display:flex;flex-direction:column;
@@ -884,6 +864,8 @@
   .rbadge--soomgo{background:#F1EDFF;color:#563CCF}
   .rbadge--soomgo .star{color:#E08B02}
   .rbadge--naver{background:#E9FAF1;color:#0A7B42}
+  .rbadge--daangn{background:#FFF1E4;color:#B54708}
+  .rbadge--daangn .star{color:#D9480F}
   .rbadge .rn{
     display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:4px;
     background:#03C75A;color:#fff;font-size:10px;font-weight:800;font-style:normal;letter-spacing:0;
@@ -901,15 +883,9 @@
     font-size:11.5px;font-weight:800;letter-spacing:-0.01em;line-height:1.4;
   }
   .rdate{flex:0 0 auto;font-size:11.5px;font-weight:600;color:var(--ink-3);letter-spacing:-0.01em;white-space:nowrap;font-variant-numeric:tabular-nums}
-  .rcard--talk{background:linear-gradient(165deg,#F8FCFF 0%,#E8F4FE 100%);border-color:var(--blue-200);box-shadow:0 24px 48px -32px rgba(25,115,190,.36)}
-  .rcard--talk .rbody{padding:20px 20px 18px}
-  .rtalk-mid{margin:auto 0;padding:16px 0 12px}
-  .rqmark{display:block;height:34px;font-family:Georgia,'Times New Roman',serif;font-size:64px;line-height:0.82;color:var(--blue-300);font-weight:700}
-  .rcard--talk .rquote{margin-top:6px;font-size:15.5px;line-height:1.72;font-weight:600;letter-spacing:-0.02em;-webkit-line-clamp:8;min-height:0}
-  .rcard--talk .rfoot{margin-top:0}
   @media(max-width:899px){
     .rev-mq{
-      --rcw:min(72vw,280px);--rgap:12px;--rdur:62s;
+      --rcw:min(72vw,280px);--rgap:12px;--rdur:75s;
       padding:6px 0 18px;
       -webkit-mask-image:linear-gradient(to right,transparent 0,#000 6%,#000 94%,transparent 100%);
       mask-image:linear-gradient(to right,transparent 0,#000 6%,#000 94%,transparent 100%);
@@ -917,9 +893,6 @@
     .rcard{border-radius:18px}
     .rbody{padding:12px 14px 13px}
     .rquote{font-size:13px}
-    .rcard--talk .rbody{padding:18px 16px 16px}
-    .rcard--talk .rquote{font-size:14.5px}
-    .rev-toggle{height:40px;font-size:12.5px;padding:0 14px}
     .rev-chips{gap:6px;margin-bottom:14px}
     .rev-chip{height:31px;padding:0 11px;font-size:12px;gap:5px}
     .rev-n{width:16px;height:16px;font-size:10px}
@@ -931,7 +904,6 @@
     .rev-mq .rev-set[aria-hidden="true"]{display:none}
     .rev-mq .rev-set{padding-right:0}
     .rcard{scroll-snap-align:start}
-    .rev-toggle{display:none}
   }
 
   /* ── cta banner ─────────────────────────── */
@@ -1630,30 +1602,14 @@
             <span class="rev-chip rev-chip--soomgo">모든 플랫폼 <b><span class="star" aria-hidden="true">★</span> 5.0</b></span>
           </div>
           <h2 id="reviewsTitle">실제 고객님들이 남긴 <span class="hl">생생한 후기</span></h2>
-          <p class="lead">숨고와 네이버 예약에 고객님이 직접 남겨주신 후기입니다. 카드에 마우스를 올리거나 손가락으로 누르고 있으면 잠시 멈춰 편하게 읽을 수 있습니다.</p>
+          <p class="lead">숨고·네이버·당근에 고객님이 직접 남겨주신 실제 후기입니다.</p>
         </div>
-        <button class="rev-toggle rv" type="button" data-rev-toggle aria-pressed="false" aria-label="자동 넘김 일시정지">
-          <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg>
-          <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5l10.5 6.5-10.5 6.5z"/></svg>
-          <span class="lb-run">자동 넘김 일시정지</span>
-          <span class="lb-play">자동 넘김 다시 재생</span>
-        </button>
       </div>
     </div>
     <div class="rev-mq rv" data-rev-mq aria-label="실제 고객 후기 슬라이드">
       <div class="rev-track" data-rev-track>
         <div class="rev-set" data-rev-set>
         <article class="rcard">
-          <div class="rphoto rphoto--single">
-            <img src="assets/rev-6056.webp" width="520" height="325" alt="네이버 예약 후기 사진 — 소파 케어 전(왼쪽)·후(오른쪽) 비교" decoding="async">
-          </div>
-          <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">참수리다</span></div>
-            <p class="rquote">리뷰 잘 안쓰는데요... 사진으로 보시다시피 정말 여러번 꼼꼼히 청소해주셔서 새거가 되었습니다...</p>
-            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">12. 8. 방문</span></div>
-          </div>
-        </article>
-        <article class="rcard">
           <div class="rphoto rphoto--pair">
             <img src="assets/rev-6047a.webp" width="173" height="173" alt="숨고 후기 사진 — 패브릭 4인용 소파 작업 전" decoding="async">
             <img src="assets/rev-6047b.webp" width="173" height="173" alt="숨고 후기 사진 — 패브릭 4인용 소파 작업 후" decoding="async">
@@ -1666,12 +1622,12 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
-            <img src="assets/rev-6057.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 햇살 드는 거실의 소파 케어 후 모습" decoding="async">
+            <img src="assets/rev-6056.webp" width="520" height="325" alt="네이버 예약 후기 사진 — 소파 케어 전(왼쪽)·후(오른쪽) 비교" decoding="async">
           </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">샤랄라811</span></div>
-            <p class="rquote">지인추천으로 소파청소를 해보았는데요 너무나 깔끔하게 해주셔서 너무나 만족합니다. 새거처럼 변신했어요^^</p>
-            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">11. 24. 방문</span></div>
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">참수리다</span></div>
+            <p class="rquote">리뷰 잘 안쓰는데요... 사진으로 보시다시피 정말 여러번 꼼꼼히 청소해주셔서 새거가 되었습니다...</p>
+            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">12. 8. 방문</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1687,12 +1643,12 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
-            <img src="assets/rev-6059.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 매트리스·소파 케어 작업 중인 현장" decoding="async">
+            <img src="assets/rev-dg-6065.webp" width="520" height="325" alt="당근 후기 사진 — 누런 때가 빠지고 환해진 화이트 패브릭" decoding="async">
           </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">스콜스0</span></div>
-            <p class="rquote">몇년전에 매트리스 청소했는데 너무 만족스러워서 이번에는 쇼파도 같이 맡겼습니다! 사장님 전문가답게 꼼꼼하게 잘 해주십니다. 감사합니다!</p>
-            <div class="rfoot"><span class="rtag">프리미엄 매트리스 케어</span><span class="rdate">4. 22. 방문</span></div>
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">프리맨v</span></div>
+            <p class="rquote">누런 때가 사라지고 환해지고 깨끗해졌습니다. 진작했어야하는데.. 그리고 최대한 세심히 시간이 걸려도 더러운부분 식초까지 묻혀가면서 세척해줬습니다. 감사합니다.</p>
+            <div class="rfoot"><span class="rtag">방문 케어</span><span class="rdate">10. 23.</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1708,12 +1664,12 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
-            <img src="assets/rev-6058.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 거실 러그 카펫 케어 후 모습" decoding="async">
+            <img src="assets/rev-6057.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 햇살 드는 거실의 소파 케어 후 모습" decoding="async">
           </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">실력다짐</span></div>
-            <p class="rquote">정말 엄청 꼼꼼히 세척해주고 가셨어요~ 러그 세척 숙제같은 일이었는데 너무 깨끗하게 해주고 가셔서 집안자체 향기도 달라졌네요~ㅎ</p>
-            <div class="rfoot"><span class="rtag">프리미엄 러그 카펫 케어</span><span class="rdate">6. 8. 방문</span></div>
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">샤랄라811</span></div>
+            <p class="rquote">지인추천으로 소파청소를 해보았는데요 너무나 깔끔하게 해주셔서 너무나 만족합니다. 새거처럼 변신했어요^^</p>
+            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">11. 24. 방문</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1728,6 +1684,16 @@
           </div>
         </article>
         <article class="rcard">
+          <div class="rphoto rphoto--single">
+            <img src="assets/rev-dg-6064.webp" width="520" height="325" alt="당근 후기 사진 — 리클라이너 소파 케어 후 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">휘뚜루</span></div>
+            <p class="rquote">소파 청소하고 나니 훨씬 환해지고 깨끗해졌어요! 얼룩진 부분도 말끔하게 지워주시고, 아래쪽이랑 뒤쪽까지 꼼꼼하게 청소해 주셔서 정말 만족스러워요. 생각보다 훨씬 깨끗해져서 기분까지 좋네요ㅎㅎ 친절하고 꼼꼼하게 해주셔서 감사합니다! 추천해요</p>
+            <div class="rfoot"><span class="rtag">리클라이너 소파 케어</span><span class="rdate">10. 09.</span></div>
+          </div>
+        </article>
+        <article class="rcard">
           <div class="rphoto rphoto--pair">
             <img src="assets/rev-6053a.webp" width="173" height="173" alt="숨고 후기 사진 — 3인용 패브릭 소파 얼룩 작업 전" decoding="async">
             <img src="assets/rev-6053b.webp" width="173" height="173" alt="숨고 후기 사진 — 3인용 패브릭 소파 작업 후" decoding="async">
@@ -1738,14 +1704,14 @@
             <div class="rfoot"><span class="rtag">소파 청소 · 3인용</span><span class="rdate">2026. 11. 21.</span></div>
           </div>
         </article>
-        <article class="rcard rcard--talk">
+        <article class="rcard">
+          <div class="rphoto rphoto--single">
+            <img src="assets/rev-6059.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 매트리스·소파 케어 작업 중인 현장" decoding="async">
+          </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--soomgo">숨고 · <b class="star">★ 5.0</b></span><span class="rwho">김**</span></div>
-            <div class="rtalk-mid">
-              <span class="rqmark" aria-hidden="true">“</span>
-              <p class="rquote">친절하시고 결과물도 만족입니다 ^^ 서비스로 세척해주신 의자는 덕분에 잘 사용중입니다!! …</p>
-            </div>
-            <div class="rfoot"><span class="rtag">소파 청소 · 6인용</span><span class="rdate">2026. 12. 17.</span></div>
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">스콜스0</span></div>
+            <p class="rquote">몇년전에 매트리스 청소했는데 너무 만족스러워서 이번에는 쇼파도 같이 맡겼습니다! 사장님 전문가답게 꼼꼼하게 잘 해주십니다. 감사합니다!</p>
+            <div class="rfoot"><span class="rtag">프리미엄 매트리스 케어</span><span class="rdate">4. 22. 방문</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1761,6 +1727,17 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--pair">
+            <img src="assets/rev-dg-6062a.webp" width="173" height="173" alt="당근 후기 사진 — 분리형 소파 전체 모습" decoding="async">
+            <img src="assets/rev-dg-6062b.webp" width="173" height="173" alt="당근 후기 사진 — 소파 좌석·등받이 케어 후 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">이소맘</span></div>
+            <p class="rquote">창피하지만 소파 구매하고 처음으로 소파청소를 합니다ㅎㅎ 다 분리해서 바닥부터 뒷면까지 청소 해주시고 제일 문제가 심한 부분도 오염이 깔끔하게 처리가 됐어요ㅎㅎ 인터넷에 찾아보면 청소기를 대여해서 셀프로도 많이 하…</p>
+            <div class="rfoot"><span class="rtag">분리형 소파 케어</span><span class="rdate">07. 05.</span></div>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto rphoto--pair">
             <img src="assets/rev-6055a.webp" width="173" height="173" alt="숨고 후기 사진 — 4인용 패브릭 소파 볼펜 자국 작업 전" decoding="async">
             <img src="assets/rev-6055b.webp" width="173" height="173" alt="숨고 후기 사진 — 4인용 패브릭 소파 작업 후" decoding="async">
           </div>
@@ -1772,27 +1749,38 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
+            <img src="assets/rev-6058.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 거실 러그 카펫 케어 후 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">실력다짐</span></div>
+            <p class="rquote">정말 엄청 꼼꼼히 세척해주고 가셨어요~ 러그 세척 숙제같은 일이었는데 너무 깨끗하게 해주고 가셔서 집안자체 향기도 달라졌네요~ㅎ</p>
+            <div class="rfoot"><span class="rtag">프리미엄 러그 카펫 케어</span><span class="rdate">6. 8. 방문</span></div>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto rphoto--single">
             <img src="assets/rev-6052.webp" width="185" height="116" alt="숨고 후기 사진 — 5인용 패브릭 소파 작업 전 얼룩" decoding="async">
           </div>
           <div class="rbody">
             <div class="rtop"><span class="rbadge rbadge--soomgo">숨고 · <b class="star">★ 5.0</b></span><span class="rwho">김**</span></div>
             <p class="rquote">소개받고 급하게 문의드렸는데 빨리 예약 잡아 주시고 깔끔하게 청소해 주셨습니다. 오래된 얼룩이라 큰 기대 없었는데 만족도가 높아요 감사합니다!</p>
             <div class="rfoot"><span class="rtag">소파 청소 · 5인용</span><span class="rdate">2026. 11. 22.</span></div>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto rphoto--pair">
+            <img src="assets/rev-dg-6063a.webp" width="173" height="173" alt="당근 후기 사진 — 반려동물 있는 집 소파 케어 후 모습" decoding="async">
+            <img src="assets/rev-dg-6063b.webp" width="173" height="173" alt="당근 후기 사진 — 소파 쿠션·아래쪽까지 케어한 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">꼬막이</span></div>
+            <p class="rquote">사장님도 친절하시고, 소파가 엄청 깨끗해졌어요!!! 얘들 둘에 고양이있는 집이라 오염이 많은데 이렇게 소파 아래쪽까지 다 해주실줄 몰랐어요 소파 바꿔야하나 고민했는데 이 가격에 새 소파되서 너무 좋아요!! 다음에 매트리스도 받으려구요ㅎㅎ감사합니다</p>
+            <div class="rfoot"><span class="rtag">소파 청소</span><span class="rdate">09. 27.</span></div>
           </div>
         </article>
         </div>
         <div class="rev-set" aria-hidden="true">
         <article class="rcard">
-          <div class="rphoto rphoto--single">
-            <img src="assets/rev-6056.webp" width="520" height="325" alt="네이버 예약 후기 사진 — 소파 케어 전(왼쪽)·후(오른쪽) 비교" decoding="async">
-          </div>
-          <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">참수리다</span></div>
-            <p class="rquote">리뷰 잘 안쓰는데요... 사진으로 보시다시피 정말 여러번 꼼꼼히 청소해주셔서 새거가 되었습니다...</p>
-            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">12. 8. 방문</span></div>
-          </div>
-        </article>
-        <article class="rcard">
           <div class="rphoto rphoto--pair">
             <img src="assets/rev-6047a.webp" width="173" height="173" alt="숨고 후기 사진 — 패브릭 4인용 소파 작업 전" decoding="async">
             <img src="assets/rev-6047b.webp" width="173" height="173" alt="숨고 후기 사진 — 패브릭 4인용 소파 작업 후" decoding="async">
@@ -1805,12 +1793,12 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
-            <img src="assets/rev-6057.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 햇살 드는 거실의 소파 케어 후 모습" decoding="async">
+            <img src="assets/rev-6056.webp" width="520" height="325" alt="네이버 예약 후기 사진 — 소파 케어 전(왼쪽)·후(오른쪽) 비교" decoding="async">
           </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">샤랄라811</span></div>
-            <p class="rquote">지인추천으로 소파청소를 해보았는데요 너무나 깔끔하게 해주셔서 너무나 만족합니다. 새거처럼 변신했어요^^</p>
-            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">11. 24. 방문</span></div>
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">참수리다</span></div>
+            <p class="rquote">리뷰 잘 안쓰는데요... 사진으로 보시다시피 정말 여러번 꼼꼼히 청소해주셔서 새거가 되었습니다...</p>
+            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">12. 8. 방문</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1826,12 +1814,12 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
-            <img src="assets/rev-6059.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 매트리스·소파 케어 작업 중인 현장" decoding="async">
+            <img src="assets/rev-dg-6065.webp" width="520" height="325" alt="당근 후기 사진 — 누런 때가 빠지고 환해진 화이트 패브릭" decoding="async">
           </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">스콜스0</span></div>
-            <p class="rquote">몇년전에 매트리스 청소했는데 너무 만족스러워서 이번에는 쇼파도 같이 맡겼습니다! 사장님 전문가답게 꼼꼼하게 잘 해주십니다. 감사합니다!</p>
-            <div class="rfoot"><span class="rtag">프리미엄 매트리스 케어</span><span class="rdate">4. 22. 방문</span></div>
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">프리맨v</span></div>
+            <p class="rquote">누런 때가 사라지고 환해지고 깨끗해졌습니다. 진작했어야하는데.. 그리고 최대한 세심히 시간이 걸려도 더러운부분 식초까지 묻혀가면서 세척해줬습니다. 감사합니다.</p>
+            <div class="rfoot"><span class="rtag">방문 케어</span><span class="rdate">10. 23.</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1847,12 +1835,12 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
-            <img src="assets/rev-6058.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 거실 러그 카펫 케어 후 모습" decoding="async">
+            <img src="assets/rev-6057.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 햇살 드는 거실의 소파 케어 후 모습" decoding="async">
           </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">실력다짐</span></div>
-            <p class="rquote">정말 엄청 꼼꼼히 세척해주고 가셨어요~ 러그 세척 숙제같은 일이었는데 너무 깨끗하게 해주고 가셔서 집안자체 향기도 달라졌네요~ㅎ</p>
-            <div class="rfoot"><span class="rtag">프리미엄 러그 카펫 케어</span><span class="rdate">6. 8. 방문</span></div>
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">샤랄라811</span></div>
+            <p class="rquote">지인추천으로 소파청소를 해보았는데요 너무나 깔끔하게 해주셔서 너무나 만족합니다. 새거처럼 변신했어요^^</p>
+            <div class="rfoot"><span class="rtag">프리미엄 소파 케어</span><span class="rdate">11. 24. 방문</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1867,6 +1855,16 @@
           </div>
         </article>
         <article class="rcard">
+          <div class="rphoto rphoto--single">
+            <img src="assets/rev-dg-6064.webp" width="520" height="325" alt="당근 후기 사진 — 리클라이너 소파 케어 후 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">휘뚜루</span></div>
+            <p class="rquote">소파 청소하고 나니 훨씬 환해지고 깨끗해졌어요! 얼룩진 부분도 말끔하게 지워주시고, 아래쪽이랑 뒤쪽까지 꼼꼼하게 청소해 주셔서 정말 만족스러워요. 생각보다 훨씬 깨끗해져서 기분까지 좋네요ㅎㅎ 친절하고 꼼꼼하게 해주셔서 감사합니다! 추천해요</p>
+            <div class="rfoot"><span class="rtag">리클라이너 소파 케어</span><span class="rdate">10. 09.</span></div>
+          </div>
+        </article>
+        <article class="rcard">
           <div class="rphoto rphoto--pair">
             <img src="assets/rev-6053a.webp" width="173" height="173" alt="숨고 후기 사진 — 3인용 패브릭 소파 얼룩 작업 전" decoding="async">
             <img src="assets/rev-6053b.webp" width="173" height="173" alt="숨고 후기 사진 — 3인용 패브릭 소파 작업 후" decoding="async">
@@ -1877,14 +1875,14 @@
             <div class="rfoot"><span class="rtag">소파 청소 · 3인용</span><span class="rdate">2026. 11. 21.</span></div>
           </div>
         </article>
-        <article class="rcard rcard--talk">
+        <article class="rcard">
+          <div class="rphoto rphoto--single">
+            <img src="assets/rev-6059.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 매트리스·소파 케어 작업 중인 현장" decoding="async">
+          </div>
           <div class="rbody">
-            <div class="rtop"><span class="rbadge rbadge--soomgo">숨고 · <b class="star">★ 5.0</b></span><span class="rwho">김**</span></div>
-            <div class="rtalk-mid">
-              <span class="rqmark" aria-hidden="true">“</span>
-              <p class="rquote">친절하시고 결과물도 만족입니다 ^^ 서비스로 세척해주신 의자는 덕분에 잘 사용중입니다!! …</p>
-            </div>
-            <div class="rfoot"><span class="rtag">소파 청소 · 6인용</span><span class="rdate">2026. 12. 17.</span></div>
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">스콜스0</span></div>
+            <p class="rquote">몇년전에 매트리스 청소했는데 너무 만족스러워서 이번에는 쇼파도 같이 맡겼습니다! 사장님 전문가답게 꼼꼼하게 잘 해주십니다. 감사합니다!</p>
+            <div class="rfoot"><span class="rtag">프리미엄 매트리스 케어</span><span class="rdate">4. 22. 방문</span></div>
           </div>
         </article>
         <article class="rcard">
@@ -1900,6 +1898,17 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--pair">
+            <img src="assets/rev-dg-6062a.webp" width="173" height="173" alt="당근 후기 사진 — 분리형 소파 전체 모습" decoding="async">
+            <img src="assets/rev-dg-6062b.webp" width="173" height="173" alt="당근 후기 사진 — 소파 좌석·등받이 케어 후 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">이소맘</span></div>
+            <p class="rquote">창피하지만 소파 구매하고 처음으로 소파청소를 합니다ㅎㅎ 다 분리해서 바닥부터 뒷면까지 청소 해주시고 제일 문제가 심한 부분도 오염이 깔끔하게 처리가 됐어요ㅎㅎ 인터넷에 찾아보면 청소기를 대여해서 셀프로도 많이 하…</p>
+            <div class="rfoot"><span class="rtag">분리형 소파 케어</span><span class="rdate">07. 05.</span></div>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto rphoto--pair">
             <img src="assets/rev-6055a.webp" width="173" height="173" alt="숨고 후기 사진 — 4인용 패브릭 소파 볼펜 자국 작업 전" decoding="async">
             <img src="assets/rev-6055b.webp" width="173" height="173" alt="숨고 후기 사진 — 4인용 패브릭 소파 작업 후" decoding="async">
           </div>
@@ -1911,12 +1920,33 @@
         </article>
         <article class="rcard">
           <div class="rphoto rphoto--single">
+            <img src="assets/rev-6058.webp" width="515" height="322" alt="네이버 예약 후기 사진 — 거실 러그 카펫 케어 후 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--naver"><i class="rn" aria-hidden="true">N</i>네이버 예약 리뷰</span><span class="rwho">실력다짐</span></div>
+            <p class="rquote">정말 엄청 꼼꼼히 세척해주고 가셨어요~ 러그 세척 숙제같은 일이었는데 너무 깨끗하게 해주고 가셔서 집안자체 향기도 달라졌네요~ㅎ</p>
+            <div class="rfoot"><span class="rtag">프리미엄 러그 카펫 케어</span><span class="rdate">6. 8. 방문</span></div>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto rphoto--single">
             <img src="assets/rev-6052.webp" width="185" height="116" alt="숨고 후기 사진 — 5인용 패브릭 소파 작업 전 얼룩" decoding="async">
           </div>
           <div class="rbody">
             <div class="rtop"><span class="rbadge rbadge--soomgo">숨고 · <b class="star">★ 5.0</b></span><span class="rwho">김**</span></div>
             <p class="rquote">소개받고 급하게 문의드렸는데 빨리 예약 잡아 주시고 깔끔하게 청소해 주셨습니다. 오래된 얼룩이라 큰 기대 없었는데 만족도가 높아요 감사합니다!</p>
             <div class="rfoot"><span class="rtag">소파 청소 · 5인용</span><span class="rdate">2026. 11. 22.</span></div>
+          </div>
+        </article>
+        <article class="rcard">
+          <div class="rphoto rphoto--pair">
+            <img src="assets/rev-dg-6063a.webp" width="173" height="173" alt="당근 후기 사진 — 반려동물 있는 집 소파 케어 후 모습" decoding="async">
+            <img src="assets/rev-dg-6063b.webp" width="173" height="173" alt="당근 후기 사진 — 소파 쿠션·아래쪽까지 케어한 모습" decoding="async">
+          </div>
+          <div class="rbody">
+            <div class="rtop"><span class="rbadge rbadge--daangn">당근 · <b class="star">★ 5.0</b></span><span class="rwho">꼬막이</span></div>
+            <p class="rquote">사장님도 친절하시고, 소파가 엄청 깨끗해졌어요!!! 얘들 둘에 고양이있는 집이라 오염이 많은데 이렇게 소파 아래쪽까지 다 해주실줄 몰랐어요 소파 바꿔야하나 고민했는데 이 가격에 새 소파되서 너무 좋아요!! 다음에 매트리스도 받으려구요ㅎㅎ감사합니다</p>
+            <div class="rfoot"><span class="rtag">소파 청소</span><span class="rdate">09. 27.</span></div>
           </div>
         </article>
         </div>
@@ -2761,44 +2791,6 @@
     if(e.key === 'Escape' && !modal.hidden) close();
   });
 
-})();
-
-/* ---------- 실제 고객 리뷰 회전초밥 마퀴 ---------- */
-(function(){
-  var mq = document.querySelector('[data-rev-mq]');
-  var btn = document.querySelector('[data-rev-toggle]');
-  if(!mq) return;
-  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  if(reduce) return;
-  var userPaused = false;
-  var resumeTimer = null;
-  function setPaused(p){ mq.classList.toggle('is-paused', !!p); }
-  function resumeLater(ms){
-    window.clearTimeout(resumeTimer);
-    resumeTimer = window.setTimeout(function(){ if(!userPaused) setPaused(false); }, ms);
-  }
-  /* 터치·펜으로 누르고 있는 동안 멈추고, 손을 떼면 잠시 뒤 다시 흐르게 */
-  mq.addEventListener('pointerdown', function(e){
-    if(e.pointerType === 'mouse') return;
-    window.clearTimeout(resumeTimer);
-    setPaused(true);
-  });
-  ['pointerup','pointercancel','pointerleave'].forEach(function(ev){
-    mq.addEventListener(ev, function(e){
-      if(e.pointerType === 'mouse') return;
-      resumeLater(2600);
-    });
-  });
-  if(btn){
-    btn.setAttribute('aria-label', '자동 넘김 일시정지');
-    btn.addEventListener('click', function(){
-      userPaused = !userPaused;
-      window.clearTimeout(resumeTimer);
-      setPaused(userPaused);
-      btn.setAttribute('aria-pressed', userPaused ? 'true' : 'false');
-      btn.setAttribute('aria-label', userPaused ? '자동 넘김 다시 재생' : '자동 넘김 일시정지');
-    });
-  }
 })();
 
 </script>
