@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>하마클린 — 매트리스·소파·카펫·의자 방문 케어</title>
-<meta name="description" content="매일 기대고 잠드는 매트리스·소파·카펫·의자, 겉보다 속부터 산뜻하게. 인천·부천·시흥·김포로 직접 찾아가는 방문 패브릭 케어, 하마클린.">
+<meta name="description" content="매일 기대고 잠드는 매트리스·소파·카펫·의자, 겉보다 속부터 산뜻하게. 인천·경기·서울로 직접 찾아가는 방문 패브릭 케어, 하마클린.">
 <meta name="theme-color" content="#F4FAFF">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dbstmdco10-afk.github.io/hamaclean/">
 <meta property="og:title" content="하마클린 — 매트리스·소파·카펫·의자 방문 케어">
-<meta property="og:description" content="우리 가족이 매일 기대고 잠드는 자리, 겉보다 속부터 산뜻하게. 인천·부천·시흥·김포 방문 케어.">
+<meta property="og:description" content="우리 가족이 매일 기대고 잠드는 자리, 겉보다 속부터 산뜻하게. 인천·경기·서울 방문 케어.">
 <meta property="og:image" content="https://dbstmdco10-afk.github.io/hamaclean/assets/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="675">
@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"하마클린","description":"매트리스·소파·카펫·의자 방문 케어 — 겉보다 속부터 산뜻하게, 친환경 세제로 케어하는 방문 패브릭 케어","telephone":"010-6351-5494","address":{"@type":"PostalAddress","streetAddress":"인천광역시 검단구 이음4로 94, 2201동 2604호"},"areaServed":"인천 · 부천 · 시흥 · 김포","openingHours":"24시간 연중무휴 · 방문 작업 예약제"}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"하마클린","description":"매트리스·소파·카펫·의자 방문 케어 — 겉보다 속부터 산뜻하게, 친환경 세제로 케어하는 방문 패브릭 케어","telephone":"010-6351-5494","address":{"@type":"PostalAddress","streetAddress":"인천광역시 검단구 이음4로 94, 2201동 2604호"},"areaServed":"인천 · 경기 · 서울","openingHours":"24시간 연중무휴 · 방문 작업 예약제"}
 </script>
 <style>
   :root{
@@ -515,6 +515,53 @@
     .price-card h3{padding:14px 18px}
     .price-rows{padding:4px 18px 10px}
   }
+  /* ── 함께 맡기면 자동 할인 배너 ─────────── */
+  .disc-banner{
+    position:relative;overflow:hidden;isolation:isolate;
+    margin:0 0 22px;padding:26px 30px 24px;border-radius:26px;
+    background:linear-gradient(135deg,#F3FBFF 0%,#DDF3FF 48%,#C2E9FF 100%);
+    border:1px solid #A9DDFA;
+    box-shadow:0 26px 50px -32px rgba(25,115,190,.55);
+  }
+  .disc-banner::before{
+    content:"";position:absolute;right:-80px;top:-110px;width:300px;height:300px;border-radius:50%;z-index:-1;
+    background:radial-gradient(circle at 30% 30%,rgba(86,194,245,.34) 0%,rgba(86,194,245,0) 70%);
+  }
+  .db-head{display:flex;align-items:center;gap:16px}
+  .db-ic{
+    flex:none;width:56px;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center;
+    background:var(--grad-brand);color:#fff;box-shadow:0 16px 30px -16px rgba(22,104,176,.7);
+  }
+  .db-ic svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .db-titles{min-width:0}
+  .db-title{font-size:clamp(1.15rem,2.1vw,1.45rem);font-weight:800;letter-spacing:-0.035em;line-height:1.25;color:var(--ink)}
+  .db-title span{color:var(--blue-700)}
+  .db-main{margin-top:6px;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 8px;font-size:clamp(1.02rem,1.7vw,1.2rem);font-weight:800;color:var(--blue-700);letter-spacing:-0.03em;line-height:1.35}
+  .db-main strong{font-weight:800;color:var(--blue-700)}
+  .db-main i{font-style:normal;color:var(--blue-400)}
+  .db-sub{flex-basis:100%;font-size:12.5px;font-weight:600;color:var(--ink-2);letter-spacing:-0.01em}
+  .db-ex{display:grid;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+  .db-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:11px 16px;border-radius:14px;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.95);box-shadow:0 10px 22px -20px rgba(25,115,190,.5)}
+  .db-items{font-size:14px;font-weight:700;color:var(--ink-2);letter-spacing:-0.015em}
+  .db-flow{display:inline-flex;align-items:center;gap:8px;margin-left:auto;white-space:nowrap}
+  .db-was{font-size:14px;font-weight:600;color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1.5px;font-variant-numeric:tabular-nums}
+  .db-arr{color:var(--blue-400);font-weight:800;font-size:14px}
+  .db-now{font-size:18px;font-weight:800;color:var(--blue-700);letter-spacing:-0.02em;font-variant-numeric:tabular-nums}
+  .db-tag{display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:999px;background:var(--blue-600);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:-0.01em}
+  .db-point{margin-top:14px;display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--blue-700);letter-spacing:-0.02em}
+  .db-point::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--blue-500);flex:none}
+  @media(max-width:640px){
+    .disc-banner{padding:20px 18px 18px;border-radius:22px;margin-bottom:18px}
+    .db-head{gap:12px;align-items:flex-start}
+    .db-ic{width:46px;height:46px;border-radius:14px}
+    .db-ic svg{width:22px;height:22px}
+    .db-row{padding:10px 12px;gap:4px 10px}
+    .db-flow{margin-left:0}
+    .db-point{font-size:13px}
+  }
+  .calc-guide{display:flex;align-items:flex-start;gap:8px;margin-top:9px;padding:8px 13px;border-radius:12px;font-size:13.5px;font-weight:800;letter-spacing:-0.01em;line-height:1.45;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);color:rgba(255,255,255,.94)}
+  .calc-guide::before{content:'';width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.6;flex:none;margin-top:6px}
+  .calc-guide[data-state="1"],.calc-guide[data-state="2"],.calc-guide[data-state="3"]{background:#fff;border-color:#fff;color:var(--blue-700);box-shadow:0 10px 22px -14px rgba(8,52,96,.6)}
   .calc{
     position:relative;overflow:hidden;isolation:isolate;
     margin-top:22px;background:var(--grad-brand);color:#fff;
@@ -563,6 +610,10 @@
   .calc-sum{min-width:0}
   .calc-result-label{display:block;font-size:12.5px;font-weight:600;color:rgba(255,255,255,.9);letter-spacing:0.02em}
   .calc-amount{margin-top:6px;font-size:clamp(2.6rem,5vw,3.5rem);font-weight:800;line-height:1.05;letter-spacing:-0.04em;color:#fff;font-variant-numeric:tabular-nums;display:block}
+  .calc-disc{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .calc-disc[hidden]{display:none}
+  .calc-was{font-size:15px;font-weight:600;color:rgba(255,255,255,.74);text-decoration:line-through;text-decoration-thickness:1.5px;font-variant-numeric:tabular-nums}
+  .calc-save{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;background:#fff;color:var(--blue-700);font-size:12.5px;font-weight:800;letter-spacing:-0.01em;line-height:1;white-space:nowrap;box-shadow:0 8px 16px -10px rgba(8,52,96,.55)}
   .calc-detail{margin-top:8px;font-size:13.5px;color:rgba(255,255,255,.9);min-height:21px;line-height:1.5;display:block}
   .calc-note{margin-top:6px;font-size:12px;line-height:1.6;color:rgba(255,255,255,.84)}
   .calc-btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -953,33 +1004,6 @@
     .cm-num{font-size:clamp(1.7rem,8.4vw,2.1rem);padding:14px 8px}
   }
 
-  /* ── kakao QR modal ─────────────────────── */
-  .cm--kakao .cm-card{padding-bottom:22px;max-height:calc(100vh - 28px);overflow-y:auto}
-  .cm--kakao .cm-card::before{height:118px}
-  .km-qr{
-    margin:16px auto 0;width:100%;max-width:340px;
-    border-radius:22px;overflow:hidden;
-    background:var(--blue-100);
-    box-shadow:0 0 0 1px var(--blue-200),0 18px 36px -22px rgba(25,115,190,.55);
-  }
-  .km-qr img{display:block;width:100%;height:auto}
-  .cm-btn--save{background:var(--grad-brand);color:#fff;box-shadow:0 18px 34px -16px rgba(25,115,190,.65)}
-  .cm-btn--save:hover{background:linear-gradient(135deg,#1B7AC4 0%,#1668B0 100%)}
-  .cm-btn--save svg{fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
-  .cm-btn--kakao{background:#fff;color:var(--blue-700);border:1px solid var(--blue-200)}
-  .cm-btn--kakao:hover{background:var(--blue-100)}
-  .cm-btn--kakao svg{fill:currentColor;stroke:none}
-  .cm--kakao .cm-actions{margin-top:16px}
-  @media(max-width:420px){
-    .km-qr{max-width:240px;border-radius:18px;margin-top:12px}
-  }
-  @media(min-width:421px) and (max-height:860px){
-    .km-qr{max-width:264px}
-  }
-  @media(min-width:421px) and (max-height:740px){
-    .km-qr{max-width:210px}
-  }
-
   /* ── shimmer ────────────────────────────── */
   .btn--brand,.btn--white,.mobar-call,.cm-btn--call{position:relative;overflow:hidden}
   .btn--brand::after,.btn--white::after,.mobar-call::after,.cm-btn--call::after,.trustbar::after{
@@ -1082,10 +1106,10 @@
             <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor"><path d="M6.6 3.8h2.9c.4 0 .8.3.9.7l.9 3.2c.1.4 0 .8-.4 1l-1.7 1.1c1 2 2.6 3.6 4.6 4.6l1.1-1.7c.2-.4.6-.5 1-.4l3.2.9c.4.1.7.5.7.9V17c0 .6-.5 1.1-1.1 1.1C10.8 18.1 5.9 13.2 5.5 4.9c0-.6.5-1.1 1.1-1.1z"/></svg>
             <span>전화 상담</span>
           </button>
-          <button class="btn btn--ghost" type="button" data-kakao-open>
+          <a class="btn btn--ghost" href="https://open.kakao.com/o/sJ2hA42i" target="_blank" rel="noopener noreferrer">
             <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg>
             <span>카카오톡 상담</span>
-          </button>
+          </a>
         </div>
       </div>
     </div>
@@ -1146,7 +1170,7 @@
       </div>
       <ul class="result-facts" data-stagger="80">
         <li><strong>약 <em>1시간 30분</em></strong><span>4인 소파 기준 소요 사례</span></li>
-        <li><strong>추가금 <em>0원</em></strong><span>현장에서 더하지 않는 정찰제</span></li>
+        <li><strong>추가금 <em>0원</em></strong><span>2개 이상 시 할인 (최대 3만 원)</span></li>
         <li><strong>천연 <em>피톤치드</em> 방역</strong><span>마무리 서비스로 진행</span></li>
       </ul>
     </div>
@@ -1271,9 +1295,29 @@
         <h2>현장에서 더하지 않는 <span class="hl">정찰제</span> 단가</h2>
         <p class="lead">현장에서 금액을 더하지 않는 정찰제입니다. 품목과 사이즈를 고르면 예상 금액을 바로 계산해 드립니다.</p>
       </div>
+      <div class="disc-banner rv" role="note" aria-label="함께 맡기면 자동 할인 안내">
+        <div class="db-head">
+          <span class="db-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.7" cy="7.7" r="1.3"/></svg></span>
+          <div class="db-titles">
+            <p class="db-title">함께 맡기면 <span>자동 할인</span></p>
+            <p class="db-main"><strong>2개 2만 원</strong><i>·</i><strong>3개 이상 3만 원</strong><span class="db-sub">(소파 · 매트리스 · 러그 기준, 추가 옵션 제외)</span></p>
+          </div>
+        </div>
+        <ul class="db-ex">
+          <li class="db-row">
+            <span class="db-items">3인 소파(9만) + 퀸 매트리스(9만)</span>
+            <span class="db-flow"><s class="db-was">18만</s><span class="db-arr" aria-hidden="true">→</span><strong class="db-now">16만 원</strong><span class="db-tag">2개 · -2만 원</span></span>
+          </li>
+          <li class="db-row">
+            <span class="db-items">소파(9만) + 매트리스(9만) + 러그 2.5M(8만)</span>
+            <span class="db-flow"><s class="db-was">26만</s><span class="db-arr" aria-hidden="true">→</span><strong class="db-now">23만 원</strong><span class="db-tag">3개 · -3만 원</span></span>
+          </li>
+        </ul>
+        <p class="db-point">한 번 방문할 때 같이 맡기시는 게 훨씬 이득이에요!</p>
+      </div>
       <div class="price-grid" data-stagger="70">
         <div class="price-card">
-          <h3>소파 케어<small>건·습식 포함</small></h3>
+          <h3>소파 케어<small>2개 이상 할인</small></h3>
           <div class="price-rows">
             <div class="price-row"><span>1인 소파 케어</span><strong>7만 원</strong></div>
             <div class="price-row"><span>2인 소파 케어</span><strong>8만 원</strong></div>
@@ -1284,7 +1328,7 @@
           </div>
         </div>
         <div class="price-card">
-          <h3>침대 매트리스<small>건·습식 포함</small></h3>
+          <h3>침대 매트리스<small>2개 이상 할인</small></h3>
           <div class="price-rows">
             <div class="price-row"><span>싱글·더블</span><strong>7만 원</strong></div>
             <div class="price-row"><span>퀸·킹</span><strong>9만 원</strong></div>
@@ -1292,7 +1336,7 @@
           </div>
         </div>
         <div class="price-card">
-          <h3>카펫·러그<small>건·습식 포함</small></h3>
+          <h3>카펫·러그<small>2개 이상 할인</small></h3>
           <div class="price-rows">
             <div class="price-row"><span>2.5M 이하</span><strong>8만 원</strong></div>
             <div class="price-row"><span>3M 이하</span><strong>10만 원</strong></div>
@@ -1330,19 +1374,24 @@
         <div class="calc-result" aria-live="polite">
           <div class="calc-sum">
             <span class="calc-result-label">예상 금액</span>
+            <p class="calc-guide" data-calc-guide data-state="0">메인 품목 2개부터 자동 할인 (2개 -2만 원 · 3개 이상 -3만 원)</p>
+            <div class="calc-disc" data-calc-disc hidden>
+              <s class="calc-was" data-calc-was></s>
+              <span class="calc-save" data-calc-save></span>
+            </div>
             <strong class="calc-amount" data-calc-price>9만 원</strong>
             <span class="calc-detail" data-calc-meta>3인 소파 케어</span>
-            <p class="calc-note">사진과 사이즈를 확인한 뒤 확정되는 예상 금액입니다.</p>
+            <p class="calc-note">사진과 사이즈를 확인한 뒤 확정되는 예상 금액입니다.<br>동시 케어 할인: 메인 품목 2개 2만 원 · 3개 이상 3만 원 할인 (추가 옵션 제외)</p>
           </div>
           <div class="calc-btns">
             <button type="button" class="btn btn--white" data-call-open>
               <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor"><path d="M6.6 3.8h2.9c.4 0 .8.3.9.7l.9 3.2c.1.4 0 .8-.4 1l-1.7 1.1c1 2 2.6 3.6 4.6 4.6l1.1-1.7c.2-.4.6-.5 1-.4l3.2.9c.4.1.7.5.7.9V17c0 .6-.5 1.1-1.1 1.1C10.8 18.1 5.9 13.2 5.5 4.9c0-.6.5-1.1 1.1-1.1z"/></svg>
               <span>전화 상담</span>
             </button>
-            <button class="btn btn--outline" type="button" data-kakao-open>
+            <a class="btn btn--outline" href="https://open.kakao.com/o/sJ2hA42i" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg>
               <span>카카오톡 상담</span>
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -1374,8 +1423,8 @@
         </li>
         <li>
           <b>STEP 04</b>
-          <h3>고온 스팀 청소 (카펫·러그)</h3>
-          <p>카페트와 러그는 고온 스팀으로 세정과 동시에 살균·소독합니다.</p>
+          <h3>고온 스팀 청소</h3>
+          <p>고온 스팀으로 세정과 동시에 살균 소독으로 전문적인 케어를 진행합니다.</p>
         </li>
         <li>
           <b>STEP 05</b>
@@ -1490,68 +1539,68 @@
       <div class="gcar rv" data-gcar>
         <div class="gtrack" data-gtrack data-stagger="60" role="list" aria-label="하마클린 카드뉴스 11장">
                     <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-00-info.webp?v=blue" data-title="매트리스·러그 속 오염과 집먼지진드기" data-alt="매트리스·러그 속 오염 정보 카드뉴스 — 겉은 깨끗해 보여도 속에는 집먼지진드기·배설물, 각질·땀·피지, 반려동물 털·미세먼지, 습기·생활 얼룩이 있어요. 건식 흡입, 습식 추출, 천연 피톤치드 케어.">
-              <span class="gframe"><img src="assets/card-00-info.webp?v=blue" width="900" height="900" loading="lazy" alt="매트리스·러그 속 오염 정보 카드뉴스 — 집먼지진드기·배설물, 각질·땀·피지, 반려동물 털·미세먼지, 습기·생활 얼룩과 건식 흡입·습식 추출·천연 피톤치드 케어"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-00-info.webp?v=blue2" data-title="매트리스·러그 속 오염과 집먼지진드기" data-alt="매트리스·러그 속 오염 정보 카드뉴스 — 겉은 깨끗해 보여도 속에는 집먼지진드기·배설물, 각질·땀·피지, 반려동물 털·미세먼지, 습기·생활 얼룩이 있어요. 건식 흡입, 습식 추출, 천연 피톤치드 케어.">
+              <span class="gframe"><img src="assets/card-00-info.webp?v=blue2" width="900" height="900" loading="lazy" alt="매트리스·러그 속 오염 정보 카드뉴스 — 집먼지진드기·배설물, 각질·땀·피지, 반려동물 털·미세먼지, 습기·생활 얼룩과 건식 흡입·습식 추출·천연 피톤치드 케어"></span>
               <span class="gcap"><b>01</b><span>매트리스·러그 속 오염과 집먼지진드기</span></span>
             </button>
           </div>
 <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-01.webp?v=blue" data-title="매트리스·소파·카펫 방문 케어" data-alt="하마클린 카드뉴스 01 표지 — 우리 가족이 매일 기대고 잠드는 자리, 겉보다 속부터 산뜻하게. 5년 이상 현장 경험, 아토피협회 추천 건식 청소기, 안전성 입증 친환경 세제, 추가 작업 강요 없음">
-              <span class="gframe"><img src="assets/card-01.webp?v=blue" width="900" height="900" loading="lazy" alt="하마클린 카드뉴스 01 표지 — 우리 가족이 매일 기대고 잠드는 자리, 겉보다 속부터 산뜻하게. 5년 이상 현장 경험, 아토피협회 추천 건식 청소기, 안전성 입증 친환경 세제, 추가 작업 강요 없음"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-01.webp?v=blue2" data-title="매트리스·소파·카펫 방문 케어" data-alt="하마클린 카드뉴스 01 표지 — 우리 가족이 매일 기대고 잠드는 자리, 겉보다 속부터 산뜻하게. 5년 이상 현장 경험, 아토피협회 추천 건식 청소기, 안전성 입증 친환경 세제, 추가 작업 강요 없음">
+              <span class="gframe"><img src="assets/card-01.webp?v=blue2" width="900" height="900" loading="lazy" alt="하마클린 카드뉴스 01 표지 — 우리 가족이 매일 기대고 잠드는 자리, 겉보다 속부터 산뜻하게. 5년 이상 현장 경험, 아토피협회 추천 건식 청소기, 안전성 입증 친환경 세제, 추가 작업 강요 없음"></span>
               <span class="gcap"><b>02</b><span>매트리스·소파·카펫 방문 케어</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-02.webp?v=blue" data-title="패브릭 소파, 작업 전과 후" data-alt="패브릭 소파 전체의 작업 전과 후를 비교한 카드뉴스">
-              <span class="gframe"><img src="assets/card-02.webp?v=blue" width="900" height="900" loading="lazy" alt="패브릭 소파 전체의 작업 전과 후를 비교한 카드뉴스"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-02.webp?v=blue2" data-title="패브릭 소파, 작업 전과 후" data-alt="패브릭 소파 전체의 작업 전과 후를 비교한 카드뉴스">
+              <span class="gframe"><img src="assets/card-02.webp?v=blue2" width="900" height="900" loading="lazy" alt="패브릭 소파 전체의 작업 전과 후를 비교한 카드뉴스"></span>
               <span class="gcap"><b>03</b><span>패브릭 소파, 작업 전과 후</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-03.webp?v=blue" data-title="등받이 얼룩, 작업 전과 후" data-alt="소파 등받이 얼룩의 작업 전과 후를 비교한 카드뉴스">
-              <span class="gframe"><img src="assets/card-03.webp?v=blue" width="900" height="900" loading="lazy" alt="소파 등받이 얼룩의 작업 전과 후를 비교한 카드뉴스"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-03.webp?v=blue2" data-title="등받이 얼룩, 작업 전과 후" data-alt="소파 등받이 얼룩의 작업 전과 후를 비교한 카드뉴스">
+              <span class="gframe"><img src="assets/card-03.webp?v=blue2" width="900" height="900" loading="lazy" alt="소파 등받이 얼룩의 작업 전과 후를 비교한 카드뉴스"></span>
               <span class="gcap"><b>04</b><span>등받이 얼룩, 작업 전과 후</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-04.webp?v=blue" data-title="침대 매트리스, 작업 전과 후" data-alt="침대 매트리스의 작업 전과 후를 비교한 카드뉴스">
-              <span class="gframe"><img src="assets/card-04.webp?v=blue" width="900" height="900" loading="lazy" alt="침대 매트리스의 작업 전과 후를 비교한 카드뉴스"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-04.webp?v=blue2" data-title="침대 매트리스, 작업 전과 후" data-alt="침대 매트리스의 작업 전과 후를 비교한 카드뉴스">
+              <span class="gframe"><img src="assets/card-04.webp?v=blue2" width="900" height="900" loading="lazy" alt="침대 매트리스의 작업 전과 후를 비교한 카드뉴스"></span>
               <span class="gcap"><b>05</b><span>침대 매트리스, 작업 전과 후</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-05.webp?v=blue" data-title="하마클린을 찾는 4가지 이유" data-alt="하마클린을 찾는 4가지 이유 카드뉴스 — 현장 경험, 건식 청소기, 친환경 세제, 추가 작업 강요 없음">
-              <span class="gframe"><img src="assets/card-05.webp?v=blue" width="900" height="900" loading="lazy" alt="하마클린을 찾는 4가지 이유 카드뉴스 — 현장 경험, 건식 청소기, 친환경 세제, 추가 작업 강요 없음"></span>
-              <span class="gcap"><b>06</b><span>하마클린을 찾는 4가지 이유</span></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-05.webp?v=blue2" data-title="하마클린을 찾는 5가지" data-alt="하마클린을 찾는 5가지 카드뉴스 — 5년 이상 현장 경험, 전문 장비를 통한 꼼꼼한 케어, 안전성 입증된 친환경 세제, 합리적인 가격 정직한 서비스, 작업 후에도 책임지는 A/S">
+              <span class="gframe"><img src="assets/card-05.webp?v=blue2" width="900" height="900" loading="lazy" alt="하마클린을 찾는 5가지 카드뉴스 — 5년 이상 현장 경험, 전문 장비를 통한 꼼꼼한 케어, 안전성 입증된 친환경 세제, 합리적인 가격 정직한 서비스, 작업 후에도 책임지는 A/S"></span>
+              <span class="gcap"><b>06</b><span>하마클린을 찾는 5가지</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-06.webp?v=blue" data-title="하마클린 5단계 케어 과정" data-alt="하마클린 5단계 케어 과정 카드뉴스 — 상태 확인, 건식 케어, 습식 케어, 고온 스팀 청소, 천연 피톤치드 방역">
-              <span class="gframe"><img src="assets/card-06.webp?v=blue" width="900" height="900" loading="lazy" alt="하마클린 5단계 케어 과정 카드뉴스 — 상태 확인, 건식 케어, 습식 케어, 고온 스팀 청소, 천연 피톤치드 방역"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-06.webp?v=blue2" data-title="하마클린 5단계 케어 과정" data-alt="하마클린 5단계 케어 과정 카드뉴스 — 상태 확인, 건식 케어, 습식 케어, 고온 스팀 청소, 천연 피톤치드 방역">
+              <span class="gframe"><img src="assets/card-06.webp?v=blue2" width="900" height="900" loading="lazy" alt="하마클린 5단계 케어 과정 카드뉴스 — 상태 확인, 건식 케어, 습식 케어, 고온 스팀 청소, 천연 피톤치드 방역"></span>
               <span class="gcap"><b>07</b><span>하마클린 5단계 케어 과정</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-07.webp?v=blue" data-title="정찰제 단가표 ① 소파 케어" data-alt="정찰제 단가표 소파 케어 카드뉴스 — 1인 7만 원부터 6인 14만 원, 추가금 안내">
-              <span class="gframe"><img src="assets/card-07.webp?v=blue" width="900" height="900" loading="lazy" alt="정찰제 단가표 소파 케어 카드뉴스 — 1인 7만 원부터 6인 14만 원, 추가금 안내"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-07.webp?v=blue2" data-title="정찰제 단가표 ① 소파 케어" data-alt="정찰제 단가표 소파 케어 카드뉴스 — 1인 7만 원부터 6인 14만 원, 추가금 안내">
+              <span class="gframe"><img src="assets/card-07.webp?v=blue2" width="900" height="900" loading="lazy" alt="정찰제 단가표 소파 케어 카드뉴스 — 1인 7만 원부터 6인 14만 원, 추가금 안내"></span>
               <span class="gcap"><b>08</b><span>정찰제 단가표 ① 소파 케어</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-08.webp?v=blue" data-title="정찰제 단가표 ② 침대 매트리스·카펫·러그" data-alt="정찰제 단가표 침대 매트리스와 카펫·러그 카드뉴스">
-              <span class="gframe"><img src="assets/card-08.webp?v=blue" width="900" height="900" loading="lazy" alt="정찰제 단가표 침대 매트리스와 카펫·러그 카드뉴스"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-08.webp?v=blue2" data-title="정찰제 단가표 ② 침대 매트리스·카펫·러그" data-alt="정찰제 단가표 침대 매트리스와 카펫·러그 카드뉴스">
+              <span class="gframe"><img src="assets/card-08.webp?v=blue2" width="900" height="900" loading="lazy" alt="정찰제 단가표 침대 매트리스와 카펫·러그 카드뉴스"></span>
               <span class="gcap"><b>09</b><span>정찰제 단가표 ② 침대 매트리스·카펫·러그</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-09.webp?v=blue" data-title="예약 전 알아두면 좋은 4가지" data-alt="예약 전 알아두면 좋은 4가지 카드뉴스 — 작업 범위, 작업 시간, 자연건조, 주차 안내">
-              <span class="gframe"><img src="assets/card-09.webp?v=blue" width="900" height="900" loading="lazy" alt="예약 전 알아두면 좋은 4가지 카드뉴스 — 작업 범위, 작업 시간, 자연건조, 주차 안내"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-09.webp?v=blue2" data-title="예약 전 알아두면 좋은 4가지" data-alt="예약 전 알아두면 좋은 4가지 카드뉴스 — 작업 범위, 작업 시간, 자연건조, 주차 안내">
+              <span class="gframe"><img src="assets/card-09.webp?v=blue2" width="900" height="900" loading="lazy" alt="예약 전 알아두면 좋은 4가지 카드뉴스 — 작업 범위, 작업 시간, 자연건조, 주차 안내"></span>
               <span class="gcap"><b>10</b><span>예약 전 알아두면 좋은 4가지</span></span>
             </button>
           </div>
           <div class="gcard" role="listitem">
-            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-10.webp?v=blue" data-title="방문 케어 예약·문의" data-alt="방문 케어 예약·문의 카드뉴스 — 전화 010-6351-5494, 카카오톡 1:1 상담 QR 코드와 네이버 블로그 QR 코드">
-              <span class="gframe"><img src="assets/card-10.webp?v=blue" width="900" height="900" loading="lazy" alt="방문 케어 예약·문의 카드뉴스 — 전화 010-6351-5494, 카카오톡 1:1 상담 QR 코드와 네이버 블로그 QR 코드"></span>
+            <button class="gbtn lightbox-btn" type="button" data-src="assets/card-10.webp?v=blue2" data-title="방문 케어 예약·문의" data-alt="방문 케어 예약·문의 카드뉴스 — 전화 010-6351-5494, 카카오톡 오픈채팅 QR 코드와 네이버 블로그 QR 코드">
+              <span class="gframe"><img src="assets/card-10.webp?v=blue2" width="900" height="900" loading="lazy" alt="방문 케어 예약·문의 카드뉴스 — 전화 010-6351-5494, 카카오톡 오픈채팅 QR 코드와 네이버 블로그 QR 코드"></span>
               <span class="gcap"><b>11</b><span>방문 케어 예약·문의</span></span>
             </button>
           </div>
@@ -1572,16 +1621,16 @@
         <div class="cta-in">
           <span class="cta-logo" aria-hidden="true"><img src="assets/logo.png" width="74" height="74" alt=""></span>
           <h2>우리 집 소파, 언제 마지막으로 씻어냈나요?</h2>
-          <p>인천 · 부천 · 시흥 · 김포 방문 · 24시간 연중무휴 · 방문 작업 예약제<br>사진이나 사이즈를 알려주시면 정확한 금액을 바로 안내해 드립니다.</p>
+          <p>인천 · 경기 · 서울 방문 · 24시간 연중무휴 · 방문 작업 예약제<br>사진이나 사이즈를 알려주시면 정확한 금액을 바로 안내해 드립니다.</p>
           <div class="cta-actions">
             <button class="btn btn--white" type="button" data-call-open>
               <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor"><path d="M6.6 3.8h2.9c.4 0 .8.3.9.7l.9 3.2c.1.4 0 .8-.4 1l-1.7 1.1c1 2 2.6 3.6 4.6 4.6l1.1-1.7c.2-.4.6-.5 1-.4l3.2.9c.4.1.7.5.7.9V17c0 .6-.5 1.1-1.1 1.1C10.8 18.1 5.9 13.2 5.5 4.9c0-.6.5-1.1 1.1-1.1z"/></svg>
               <span>전화 상담</span>
             </button>
-            <button class="btn btn--outline" type="button" data-kakao-open>
+            <a class="btn btn--outline" href="https://open.kakao.com/o/sJ2hA42i" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg>
               <span>카카오톡 상담</span>
-            </button>
+            </a>
           </div>
         </div>
       </div>
@@ -1614,16 +1663,16 @@
       <div><dt>상호</dt><dd>하마클린</dd></div>
       <div><dt>전화</dt><dd><button class="foot-call" type="button" data-call-open>010-6351-5494</button></dd></div>
       <div><dt>운영시간</dt><dd>24시간 연중무휴 · 방문 작업 예약제</dd></div>
-      <div><dt>방문 지역</dt><dd>인천 · 부천 · 시흥 · 김포</dd></div>
+      <div><dt>방문 지역</dt><dd>인천 · 경기 · 서울</dd></div>
       <div class="wide"><dt>주소</dt><dd>인천광역시 검단구 이음4로 94, 2201동 2604호</dd></div>
     </dl>
 
     <div class="foot-bottom">
       <div class="foot-links">
-        <button type="button" class="foot-kakao" data-kakao-open>
+        <a class="foot-kakao" href="https://open.kakao.com/o/sJ2hA42i" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg>
           <span>카카오톡 상담</span>
-        </button>
+        </a>
         <a href="https://m.blog.naver.com/hamacrean" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-8.5 8.5M18 14v4.5A1.5 1.5 0 0116.5 20h-11A1.5 1.5 0 014 18.5v-11A1.5 1.5 0 015.5 6H10"/></svg>
           <span>네이버 블로그</span>
@@ -1639,9 +1688,9 @@
   <button class="qb-btn qb-btn--call" type="button" data-call-open aria-label="전화 상담" title="전화 상담">
     <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor"><path d="M6.6 3.8h2.9c.4 0 .8.3.9.7l.9 3.2c.1.4 0 .8-.4 1l-1.7 1.1c1 2 2.6 3.6 4.6 4.6l1.1-1.7c.2-.4.6-.5 1-.4l3.2.9c.4.1.7.5.7.9V17c0 .6-.5 1.1-1.1 1.1C10.8 18.1 5.9 13.2 5.5 4.9c0-.6.5-1.1 1.1-1.1z"/></svg>
   </button>
-  <button class="qb-btn" type="button" data-kakao-open aria-label="카카오톡 상담" title="카카오톡 상담">
+  <a class="qb-btn" aria-label="카카오톡 상담" title="카카오톡 상담" href="https://open.kakao.com/o/sJ2hA42i" target="_blank" rel="noopener noreferrer">
     <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg>
-  </button>
+  </a>
   <a class="qb-btn" href="#guide" aria-label="카드뉴스 보기" title="카드뉴스 보기">
     <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 10h17"/></svg>
   </a>
@@ -1656,10 +1705,10 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.8h2.9c.4 0 .8.3.9.7l.9 3.2c.1.4 0 .8-.4 1l-1.7 1.1c1 2 2.6 3.6 4.6 4.6l1.1-1.7c.2-.4.6-.5 1-.4l3.2.9c.4.1.7.5.7.9V17c0 .6-.5 1.1-1.1 1.1C10.8 18.1 5.9 13.2 5.5 4.9c0-.6.5-1.1 1.1-1.1z"/></svg>
     <span>전화 상담</span>
   </button>
-  <button class="mobar-kakao" type="button" data-kakao-open>
+  <a class="mobar-kakao" href="https://open.kakao.com/o/sJ2hA42i" target="_blank" rel="noopener noreferrer">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg>
     <span>카카오톡 상담</span>
-  </button>
+  </a>
 </nav>
 
 <!-- 카드뉴스 라이트박스 -->
@@ -1697,29 +1746,6 @@
       <a class="cm-btn cm-btn--call" href="tel:01063515494">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.8h2.9c.4 0 .8.3.9.7l.9 3.2c.1.4 0 .8-.4 1l-1.7 1.1c1 2 2.6 3.6 4.6 4.6l1.1-1.7c.2-.4.6-.5 1-.4l3.2.9c.4.1.7.5.7.9V17c0 .6-.5 1.1-1.1 1.1C10.8 18.1 5.9 13.2 5.5 4.9c0-.6.5-1.1 1.1-1.1z"/></svg>
         <span>바로 전화 걸기</span>
-      </a>
-    </div>
-  </div>
-</div>
-
-<!-- 카카오톡 상담 QR 모달 -->
-<div class="cm cm--kakao" id="kakaoModal" role="dialog" aria-modal="true" aria-labelledby="kakaoModalTitle" aria-describedby="kakaoModalDesc" hidden>
-  <div class="cm-card">
-    <button class="cm-close" id="kakaoModalClose" type="button" aria-label="닫기">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-    <span class="cm-ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg></span>
-    <h2 class="cm-title" id="kakaoModalTitle">카카오톡 상담</h2>
-    <p class="cm-desc" id="kakaoModalDesc">PC는 바로 스캔 / 모바일은 QR 저장 후<br>카톡 → QR 스캔 → 앨범에서 선택</p>
-    <div class="km-qr"><img src="assets/kakao-qr.jpg?v=blue" width="800" height="987" loading="lazy" alt="하마클린 카카오톡 1:1 상담 QR 코드 — 스캔하면 카카오톡 1:1 채팅이 열립니다"></div>
-    <div class="cm-actions">
-      <a class="cm-btn cm-btn--save" href="assets/kakao-qr.jpg?v=blue" download="hamaclean-kakao-qr.jpg">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11"/><path d="M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19.5h14"/></svg>
-        <span>QR 이미지 저장</span>
-      </a>
-      <a class="cm-btn cm-btn--kakao" href="https://qr.kakao.com/talk/zs59g74dpR6ZvN0OARPpYLkSKOk-" target="_blank" rel="noopener noreferrer">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5c-4.4 0-8 2.8-8 6.2 0 2 1.2 3.8 3.2 5l-.8 2.8c-.1.4.3.7.7.5l3.2-2c.5.1 1.1.1 1.7.1 4.4 0 8-2.8 8-6.4S16.4 4.5 12 4.5z"/></svg>
-        <span>카톡 앱에서 열기</span>
       </a>
     </div>
   </div>
@@ -2000,6 +2026,10 @@
 
   var outMeta = calc.querySelector('[data-calc-meta]');
   var outPrice = calc.querySelector('[data-calc-price]');
+  var outDisc = calc.querySelector('[data-calc-disc]');
+  var outWas = calc.querySelector('[data-calc-was]');
+  var outSave = calc.querySelector('[data-calc-save]');
+  var outGuide = calc.querySelector('[data-calc-guide]');
 
   function saveCalc(){
     try { window.localStorage.setItem(CALC_KEY, JSON.stringify({ items: selItems, addons: selAddons })); } catch (e) {}
@@ -2021,11 +2051,34 @@
       var it = CALC_ADDONS.filter(function(x){ return x.id === id; })[0];
       if(it){ names.push(it.n + ' +' + wonShort(it.p)); total += it.p; }
     });
+    // 동시 케어 할인: 메인 품목(소파·매트리스·카펫/러그) 선택 개수만 센다 — 추가 옵션은 제외
+    var mainCount = selItems.length;
+    var discount = mainCount >= 3 ? 30000 : (mainCount === 2 ? 20000 : 0);
+    if(discount > total) discount = total;
+    var guideState, guideText;
+    if(mainCount >= 3){
+      guideState = '3'; guideText = '최대 묶음 할인 -3만 원 적용!';
+    } else if(mainCount === 2){
+      guideState = '2'; guideText = '묶음 할인 -2만 원 적용! 1개 더 고르면 -3만 원!';
+    } else if(mainCount === 1){
+      guideState = '1'; guideText = '1개 더 고르면 2만 원 자동 할인!';
+    } else {
+      guideState = '0'; guideText = '메인 품목 2개부터 자동 할인 (2개 -2만 원 · 3개 이상 -3만 원)';
+    }
+    if(outGuide){ outGuide.textContent = guideText; outGuide.setAttribute('data-state', guideState); }
     if(!names.length){
       outMeta.textContent = '품목을 선택해 주세요';
       outPrice.textContent = '0만 원';
+      if(outDisc) outDisc.hidden = true;
+    } else if(discount > 0){
+      outMeta.textContent = names.join(' + ');
+      if(outWas) outWas.textContent = won(total);
+      if(outSave) outSave.textContent = '묶음 할인 -' + won(discount);
+      if(outDisc) outDisc.hidden = false;
+      outPrice.textContent = won(total - discount);
     } else {
       outMeta.textContent = names.join(' + ');
+      if(outDisc) outDisc.hidden = true;
       outPrice.textContent = won(total);
     }
   }
@@ -2274,40 +2327,6 @@
 
 })();
 
-/* ---------- 카카오톡 상담 QR 모달 ---------- */
-(function(){
-  var modal = document.getElementById('kakaoModal');
-  if(!modal) return;
-  var closeBtn = document.getElementById('kakaoModalClose');
-  var lastFocus = null, hideTimer = null;
-
-  function open(){
-    if(hideTimer){ clearTimeout(hideTimer); hideTimer = null; }
-    lastFocus = document.activeElement;
-    modal.hidden = false;
-    document.documentElement.classList.add('cm-open');
-    window.requestAnimationFrame(function(){
-      window.requestAnimationFrame(function(){ modal.classList.add('open'); });
-    });
-    try{ closeBtn.focus({preventScroll:true}); }catch(e){ closeBtn.focus(); }
-  }
-  function close(){
-    modal.classList.remove('open');
-    document.documentElement.classList.remove('cm-open');
-    hideTimer = setTimeout(function(){ modal.hidden = true; hideTimer = null; }, 210);
-    if(lastFocus && lastFocus.focus){
-      try{ lastFocus.focus({preventScroll:true}); }catch(e){ lastFocus.focus(); }
-    }
-  }
-  [].slice.call(document.querySelectorAll('[data-kakao-open]')).forEach(function(b){
-    b.addEventListener('click', function(e){ e.preventDefault(); open(); });
-  });
-  modal.addEventListener('click', function(e){ if(e.target === modal) close(); });
-  closeBtn.addEventListener('click', close);
-  document.addEventListener('keydown', function(e){
-    if(e.key === 'Escape' && !modal.hidden) close();
-  });
-})();
 </script>
 </body>
 </html>
