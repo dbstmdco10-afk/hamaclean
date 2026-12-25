@@ -455,7 +455,10 @@
   }
 
   /* ── strengths ──────────────────────────── */
-  .strgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .strgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+  .strgrid > .str-card{grid-column:span 2}
+  .strgrid > .str-card:nth-child(4){grid-column:2 / span 2}
+  .strgrid > .str-card:nth-child(5){grid-column:4 / span 2}
   .str-card{
     background:#fff;border:1px solid var(--line);border-radius:24px;
     padding:30px 30px 28px;box-shadow:var(--shadow-card);
@@ -473,8 +476,14 @@
   .str-no{font-size:12px;font-weight:800;color:var(--blue-600);letter-spacing:.14em;line-height:1.6}
   .str-card h3{font-size:clamp(1.24rem,1.9vw,1.5rem);letter-spacing:-0.03em;line-height:1.3;font-weight:800}
   .str-card p{margin-top:11px;font-size:14.6px;line-height:1.8;color:var(--ink-2);max-width:460px}
+  @media(max-width:899px){
+    .strgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .strgrid > .str-card:nth-child(4){grid-column:auto / span 2}
+    .strgrid > .str-card:nth-child(5){grid-column:2 / span 2}
+  }
   @media(max-width:640px){
     .strgrid{grid-template-columns:1fr;gap:12px}
+    .strgrid > .str-card,.strgrid > .str-card:nth-child(4),.strgrid > .str-card:nth-child(5){grid-column:auto}
     .str-card{padding:22px 20px 20px;border-radius:20px}
     .str-top{margin-bottom:14px}
     .str-ic{width:44px;height:44px;border-radius:13px}
@@ -1207,7 +1216,7 @@
   <section class="section" id="why">
     <div class="wrap">
       <div class="sec-head rv">
-        <h2>하마클린을 찾는 <span class="hl">4가지 이유</span></h2>
+        <h2>하마클린을 찾는 <span class="hl">5가지</span></h2>
         <p class="lead">작업을 맡기기 전에 확인하시면 좋은 기준입니다.</p>
       </div>
       <div class="strgrid" data-stagger="80">
@@ -1224,24 +1233,32 @@
             <span class="str-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8.5h9.5a2.6 2.6 0 1 0-2.6-2.6"/><path d="M4 12.5h13a2.6 2.6 0 1 1-2.6 2.6"/><path d="M4 16.5h6"/></svg></span>
             <span class="str-no">02</span>
           </div>
-          <h3>아토피협회 추천 건식 청소기</h3>
-          <p>아토피협회 추천 건식 전용 청소기로 미세먼지·진드기까지 흡입합니다.</p>
-        </article>
-        <article class="str-card">
-          <div class="str-top">
-            <span class="str-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.4-3 8.1-7.5 9.5-4.5-1.4-7.5-5.1-7.5-9.5V6z"/><path d="M8.6 12.1l2.3 2.3 4.5-4.6"/></svg></span>
-            <span class="str-no">03</span>
-          </div>
-          <h3>추가 작업 강요 없음</h3>
-          <p>안내한 작업 외 추가 시공을 권하지 않습니다.</p>
+          <h3>전문 장비를 통한 꼼꼼한 케어</h3>
+          <p>전용 건·습식 케어 장비로 눈에 안 보이는 섬유 속 먼지와 오염까지 꼼꼼하게 관리합니다.</p>
         </article>
         <article class="str-card">
           <div class="str-top">
             <span class="str-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19c3-4 6-6 10-8"/></svg></span>
-            <span class="str-no">04</span>
+            <span class="str-no">03</span>
           </div>
           <h3>안전성 입증된 친환경 세제</h3>
-          <p>유독성 화학약품 없이 안전성이 입증된 친환경 세제만 사용합니다.</p>
+          <p>유독성 화학약품 없이 안전성이 입증된 친환경 세제만 사용해 아이와 반려동물이 있는 집에서도 안심할 수 있습니다.</p>
+        </article>
+        <article class="str-card">
+          <div class="str-top">
+            <span class="str-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.4-3 8.1-7.5 9.5-4.5-1.4-7.5-5.1-7.5-9.5V6z"/><path d="M8.6 12.1l2.3 2.3 4.5-4.6"/></svg></span>
+            <span class="str-no">04</span>
+          </div>
+          <h3>합리적인 가격 정직한 서비스</h3>
+          <p>사전에 안내해 드린 정찰제 단가 그대로, 투명하고 정직하게 작업합니다.</p>
+        </article>
+        <article class="str-card">
+          <div class="str-top">
+            <span class="str-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4.5V9h-4.5"/></svg></span>
+            <span class="str-no">05</span>
+          </div>
+          <h3>작업 후에도 책임지는 A/S</h3>
+          <p>작업이 끝난 뒤에도 불편하거나 아쉬운 부분이 있으면 책임지고 다시 확인해 드립니다.</p>
         </article>
       </div>
     </div>
