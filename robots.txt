@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hamacrean.vercel.app/sitemap.xml
+Sitemap: https://hamaclean.vercel.app/sitemap.xml
