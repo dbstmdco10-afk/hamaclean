@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://dbstmdco10-afk.github.io/hamaclean/">
 <meta property="og:title" content="하마클린 — 매트리스·소파·카펫·의자 방문 케어">
 <meta property="og:description" content="우리 가족이 매일 기대고 잠드는 자리, 겉보다 속부터 산뜻하게. 인천·부천·시흥·김포 방문 케어.">
-<meta property="og:image" content="https://dbstmdco10-afk.github.io/hamaclean/assets/og-image.jpg">
+<meta property="og:image" content="https://dbstmdco10-afk.github.io/hamaclean/assets/og-image.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="675">
 <meta name="twitter:card" content="summary_large_image">
@@ -296,45 +296,36 @@
   .trustwrap{position:relative;z-index:5;margin-top:-46px}
   .trustbar{
     position:relative;overflow:hidden;
-    display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));gap:8px 20px;align-items:center;
-    padding:18px 26px;border-radius:22px;
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 20px;align-items:center;
+    padding:20px 26px;border-radius:22px;
     background:var(--grad-brand);
     color:#fff;
     box-shadow:0 30px 60px -26px rgba(11,67,122,.62);
   }
   .trustbar li{position:relative;z-index:1;display:flex;align-items:center;gap:12px;min-width:0}
-  .trust-logo{grid-column:auto;justify-self:start}
-  .trust-logo-mark{
-    display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;
-    background:#fff;overflow:hidden;flex:0 0 auto;
-    box-shadow:0 12px 26px -12px rgba(4,32,64,.6),0 0 0 4px rgba(255,255,255,.22);
-  }
-  .trust-logo-mark img{width:46px;height:46px;object-fit:contain}
   .trust-ic{
     flex:0 0 auto;width:44px;height:44px;border-radius:50%;
     display:flex;align-items:center;justify-content:center;
     background:rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);
   }
   .trust-ic svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .trustbar span{font-size:15px;font-weight:700;letter-spacing:-0.015em;line-height:1.3;white-space:nowrap}
+  .trustbar span{font-size:15px;font-weight:700;letter-spacing:-0.015em;line-height:1.3;word-break:keep-all}
   @media(max-width:1080px){
     .trustbar{padding:16px 20px;gap:8px 14px}
-    .trustbar span{font-size:13.5px;white-space:normal}
+    .trustbar span{font-size:13.5px}
     .trust-ic{width:38px;height:38px}
     .trust-ic svg{width:19px;height:19px}
-    .trust-logo-mark{width:48px;height:48px}
-    .trust-logo-mark img{width:40px;height:40px}
   }
   @media(max-width:899px){
-    .trustwrap{margin-top:-24px}
+    .trustwrap{margin-top:-8px}
     .trustbar{grid-template-columns:1fr 1fr;gap:12px 10px;padding:14px 14px 16px;border-radius:20px}
-    .trust-logo{grid-column:1/-1;justify-self:center;margin-bottom:2px}
-    .trust-logo-mark{width:50px;height:50px}
-    .trust-logo-mark img{width:41px;height:41px}
     .trustbar li{gap:9px}
     .trust-ic{width:34px;height:34px}
     .trust-ic svg{width:18px;height:18px}
     .trustbar span{font-size:12.5px;line-height:1.35}
+  }
+  @media(max-width:359px){
+    .trustbar{grid-template-columns:1fr;gap:10px 0}
   }
 
   /* ── before / after compare ─────────────── */
@@ -1030,7 +1021,7 @@
   <!-- 첫 화면 -->
   <section class="hero" aria-label="하마클린 소개">
     <div class="hero-media">
-      <img src="assets/hero-sofa.webp" width="1344" height="756" fetchpriority="high" alt="따뜻한 햇살이 드는 거실의 베이지 패브릭 소파 (연출 이미지)">
+      <img src="assets/hero-sofa.webp?v=2" width="1344" height="756" fetchpriority="high" alt="밝은 햇살이 드는 화이트 거실의 아이보리 패브릭 소파 (연출 이미지)">
       <span class="hero-glow" aria-hidden="true"></span>
       <span class="hero-cap">연출 이미지</span>
     </div>
@@ -1062,22 +1053,21 @@
   <section class="trustwrap" aria-label="운영 정보">
     <div class="wrap">
       <ul class="trustbar rv">
-        <li class="trust-logo"><span class="trust-logo-mark"><img src="assets/logo.png" width="46" height="46" alt="하마클린 로고"></span></li>
         <li>
           <span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.2"/><path d="M8.6 13.2L7 21l5-2.6L17 21l-1.6-7.8"/></svg></span>
           <span>5년 이상 현장 경험</span>
         </li>
         <li>
           <span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8.5h9.5a2.6 2.6 0 1 0-2.6-2.6"/><path d="M4 12.5h13a2.6 2.6 0 1 1-2.6 2.6"/><path d="M4 16.5h6"/></svg></span>
-          <span>아토피협회 추천 건식 청소기</span>
+          <span>전문 장비를 통한 꼼꼼한 케어</span>
         </li>
         <li>
           <span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.4-3 8.1-7.5 9.5-4.5-1.4-7.5-5.1-7.5-9.5V6z"/><path d="M8.6 12.1l2.3 2.3 4.5-4.6"/></svg></span>
-          <span>추가 작업 강요 없음</span>
+          <span>합리적인 가격 정직한 서비스</span>
         </li>
         <li>
           <span class="trust-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 10-13 0C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
-          <span>인천·부천·시흥·김포 방문</span>
+          <span>인천 경기 서울</span>
         </li>
       </ul>
     </div>
